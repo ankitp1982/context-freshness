@@ -1,0 +1,8 @@
+{
+  "policy": {"authority_rank": {"adr": 3, "chat": 1}},
+  "query": {"key":"renewal-owner", "scope":"billing", "at":"2026-11-29T18:00:00-08:00", "grants":["internal"], "revisions": {}},
+  "records": [
+    {"id":"adr-17", "key":"renewal-owner", "scope":"billing", "authority":"adr", "requires":["internal"], "source":"docs/adr-17.md", "effective_at":"2026-01-01T00:00:00Z", "value":"billing"},
+    {"id":"chat-91", "key":"renewal-owner", "scope":"billing", "authority":"chat", "requires":["internal"], "source":"messages/91", "effective_at":"2026-11-28T00:00:00Z", "value":"checkout"}
+  ]
+}
