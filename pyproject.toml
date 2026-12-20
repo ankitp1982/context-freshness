@@ -1,0 +1,8 @@
+[project]
+name = "context-freshness"
+version = "0.1.0"
+description = "Deterministic resolver for dated, scoped knowledge records with provenance."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ankit Patel", email = "ankitp@gmail.com" }]
